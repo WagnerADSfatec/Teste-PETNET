@@ -1,0 +1,182 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&family=Roboto&family=Source+Code+Pro&family=Open+Sans&display=swap');
+
+/* Inicio do geral*/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Montserrat', 'Source Code Pro', 'Roboto', 'Open Sans';
+}
+/********************************************************************************************/
+:root {
+  --color_01: #233BD1;
+  --color_02: #FFF37A;
+  --color_03: #ffffff;
+  --color_04: #000000;
+}
+/* Fim do geral*/
+
+/* Inicio do navbar*/
+.navbar {
+  background-color: var(--color_01); /* Azul do seu tema */
+}
+.navbar .container-fluid {
+  position: relative;
+}
+/********************************************************************************************/
+.navbar-brand {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  font-weight: bold;
+  color: var(--color_03);
+}
+.navbar-brand:hover {
+  color: var(--color_02);
+}
+/********************************************************************************************/
+.navbar-toggler {
+  border-color: var(--color_03); 
+}
+.navbar-toggler-icon {
+  background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='white' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+}
+.navbar-toggler:hover {
+  background-color: var(--color_03);
+}
+.navbar-toggler:hover .navbar-toggler-icon {
+  filter: brightness(0);
+}
+/********************************************************************************************/
+.offcanvas{
+    background-color: var(--color_01);
+}
+.offcanvas-title {
+color: var(--color_03);
+  font-weight: 600 bold;
+}
+/********************************************************************************************/
+.nav-link {
+color: var(--color_03);
+  transition: color 0.3s ease;
+}
+.nav-link:hover {
+  color: var(--color_02);
+}
+/* Fim do navbar*/
+
+/* Inicio do body*/
+body{
+    padding-top: 56px;
+}
+/* Fim do body*/
+
+/* Inicio do header*/
+.titulo1{
+  padding-top: 50px;
+  font-weight: 900;
+  color: var(--color_01);
+
+}
+/* Fim do header*/
+
+/* Inicio do main*/
+.search-container {
+    position: relative;
+    max-width: 900px;     
+    margin: 20px auto;    
+}
+
+.search-input {
+    width: 100%;
+    padding: 10px 40px 10px 15px;  
+    border: 2px solid var(--color_04);
+    border-radius: 25px;            
+    font-size: 16px;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+.search-input:focus {
+    border-color: var(--color_01);
+}
+
+.search-icon {
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 18px;
+    color: var(--color_01);
+    pointer-events: none;  
+}
+/********************************************************************************************/
+@media (max-width: 576px) {
+    .search-container {
+        max-width: 90%;
+    }
+    .search-input {
+        font-size: 14px;
+    }
+    .search-icon {
+        font-size: 16px;
+    }
+} 
+/********************************************************************************************/
+.sublinhado{
+  color: #3366cc;       
+  text-decoration: underline; 
+  font-weight: bold;     
+}
+/********************************************************************************************/
+.custom-card {
+    border: 1px solid var(--color_01); 
+    border-radius: 15px;
+    padding: 30px;
+    background-color: var(--color_03);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+    transition: box-shadow 0.3s ease, transform 0.3s ease;
+   
+}
+.custom-card img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 12px;
+}
+/********************************************************************************************/
+.titulo1 {
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--color_01);
+}
+/********************************************************************************************/
+.info p {
+    font-size: 1rem;
+    margin-bottom: 8px;
+    color: #333;
+}
+/********************************************************************************************/
+.sublinhado {
+    color: var(--color_01);
+    font-weight: 600;
+}
+/********************************************************************************************/
+@media (max-width: 768px) {
+    .custom-card {
+        padding: 20px;
+    }
+
+    .titulo1 {
+        font-size: 1.5rem;
+        text-align: center;
+    }
+
+    .info p {
+        font-size: 0.95rem;
+    }
+
+    .col-md-4 {
+        text-align: center;
+    }
+}
+/* Fim do main*/
